@@ -33,3 +33,16 @@ This project focuses on understanding property Student performance and identifyi
 🚀Excited to share my latest Student Performance Analysis Dashboard built using Power BI
     This project focuses on analyzing Student performance.
 
+    ### 6.	Screenshots / Demos
+Show what the dashboard looks like.
+Example: ![Dashboard Preview](https://github.com/NandiniSatghare09/Student-Performance-Analysis/blob/main/Dashboard%201.png)
+
+-------------------------------------------------------------------------------------------------------------------------------------
+
+        ![Dashboard Preview](https://github.com/NandiniSatghare09/Student-Performance-Analysis/blob/main/exam%202.png)
+
+        -------------------------------------------------------------------------------------------------------------------------------------
+        ![Dashboard Preview](https://github.com/NandiniSatghare09/Student-Performance-Analysis/blob/main/student%203.png)
+
+
+
